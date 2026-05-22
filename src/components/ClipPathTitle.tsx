@@ -28,3 +28,4 @@ const ClipPathTitle = ({ title, color, bg, className, borderColor } : { title: s
 };
 
 export default ClipPathTitle;
+
